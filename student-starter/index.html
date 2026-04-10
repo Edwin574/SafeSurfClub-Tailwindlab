@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safe Surf Club — Online Safety for Kids</title>
+    <!--
+      STUDENT STARTER — Content + structure + a small plain CSS file
+
+      styles.css shows “normal” CSS (selectors + properties). Your job is to
+      ADD Tailwind utility classes in HTML so the page matches (or beats) the
+      instructor demo. Both can work together: classes in HTML usually win when
+      they set the same thing as a simple body or “a” rule.
+
+      Reference: ../instructor-demo/index.html · Docs: https://tailwindcss.com/docs
+    -->
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <a href="#">Safe Surf Club</a>
+        <ul>
+          <li><a href="#tips">Smart tips</a></li>
+          <li><a href="#rules">Golden rules</a></li>
+          <li><a href="#help">Get help</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section aria-labelledby="hero-heading">
+        <div>
+          <div>
+            <p>For kids &amp; families</p>
+            <h1 id="hero-heading">
+              Be clever, be kind, be <span>safe online</span>
+            </h1>
+            <p>
+              The internet is an amazing place to learn and play. These simple
+              ideas help you enjoy it without giving away your privacy or
+              trusting the wrong people.
+            </p>
+            <div>
+              <a href="#tips">Explore the tips</a>
+              <a href="#rules">See the golden rules</a>
+            </div>
+          </div>
+          <aside aria-label="Quick safety check">
+            <div>
+              <p>Quick safety check</p>
+              <p>
+                Would you tell a stranger your home address in real life?
+              </p>
+              <p>
+                If the answer is <strong>no</strong>, don’t share it in games,
+                chats, or profiles either. Personal details stay private.
+              </p>
+              <ul>
+                <li>Use nicknames, not your full name, in public spaces.</li>
+                <li>
+                  Talk to a trusted adult if something feels weird or scary.
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="tips" aria-labelledby="tips-heading">
+        <div>
+          <h2 id="tips-heading">Smart tips for everyday online life</h2>
+          <p>
+            Add Tailwind classes to turn this block into a responsive grid of
+            cards. Compare your result with the instructor demo.
+          </p>
+          <div>
+            <article>
+              <div aria-hidden="true">🔐</div>
+              <h3>Lock your accounts</h3>
+              <p>
+                Use strong passwords with a grown-up’s help. Never share
+                passwords—not even with friends.
+              </p>
+            </article>
+            <article>
+              <div aria-hidden="true">💬</div>
+              <h3>Strangers are still strangers</h3>
+              <p>
+                People online might not be who they say they are. Don’t meet up
+                or send photos without a trusted adult.
+              </p>
+            </article>
+            <article>
+              <div aria-hidden="true">🧩</div>
+              <h3>Think before you click</h3>
+              <p>
+                Weird links and “free prizes” can be tricks. When unsure, close
+                the tab and ask an adult.
+              </p>
+            </article>
+            <article>
+              <div aria-hidden="true">🤝</div>
+              <h3>Kindness counts</h3>
+              <p>
+                Words stick. Treat others the way you want to be treated—and
+                tell an adult if you see bullying.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="rules" aria-labelledby="rules-heading">
+        <div>
+          <div>
+            <div>
+              <h2 id="rules-heading">Five golden rules</h2>
+              <p>Memorise these like a safety helmet for the internet.</p>
+              <ol>
+                <li>
+                  <span>1</span>
+                  <span
+                    ><strong>Ask first</strong> before downloading apps or
+                    buying anything.</span
+                  >
+                </li>
+                <li>
+                  <span>2</span>
+                  <span
+                    ><strong>Keep private info private</strong> — school,
+                    address, phone, photos.</span
+                  >
+                </li>
+                <li>
+                  <span>3</span>
+                  <span
+                    ><strong>Screens off at bedtime</strong> — rest helps your
+                    brain and mood.</span
+                  >
+                </li>
+                <li>
+                  <span>4</span>
+                  <span
+                    ><strong>Tell a trusted adult</strong> if something upsets
+                    you. You won’t get in trouble for asking for help.</span
+                  >
+                </li>
+                <li>
+                  <span>5</span>
+                  <span
+                    ><strong>Balance screen time</strong> with play outside,
+                    hobbies, and family time.</span
+                  >
+                </li>
+              </ol>
+            </div>
+            <div>
+              <p>Class challenge</p>
+              <p>
+                In pairs, pick one rule and rewrite it as a poster headline in
+                plain language for younger children.
+              </p>
+              <p>
+                Bonus: after you add Tailwind classes, change one colour or
+                spacing utility and describe what happened.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="help" aria-labelledby="help-heading">
+        <div>
+          <h2 id="help-heading">If you need help</h2>
+          <p>
+            Always talk to a parent, carer, or teacher you trust. They can help
+            report problems and keep you safe.
+          </p>
+          <div>
+            <p>
+              <strong>Remember:</strong> you’re learning to use powerful tools.
+              Pausing and asking questions is a smart move—not a silly one.
+            </p>
+            <a href="#">Back to top</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Safe Surf Club — a classroom demo page. Content is for learning only;
+        your school or family may have extra rules for devices and accounts.
+      </p>
+      <p>Built with HTML + styles.css + Tailwind CSS (CDN).</p>
+    </footer>
+  </body>
+</html>

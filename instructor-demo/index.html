@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safe Surf Club — Online Safety for Kids</title>
+    <!-- Tailwind via CDN: no install needed — perfect for learning -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ["DM Sans", "system-ui", "sans-serif"],
+              body: ["Source Sans 3", "system-ui", "sans-serif"],
+            },
+            colors: {
+              ocean: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                500: "#0ea5e9",
+                700: "#0369a1",
+                900: "#0c4a6e",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,600;0,9..40,700;1,9..40,600&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-b from-ocean-50 via-white to-sky-50 font-body text-slate-800 antialiased"
+  >
+    <!-- Navigation: flex, spacing, rounded buttons -->
+    <header
+      class="sticky top-0 z-10 border-b border-sky-100/80 bg-white/80 backdrop-blur-md"
+    >
+      <nav
+        class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:px-6"
+        aria-label="Main"
+      >
+        <a
+          href="#"
+          class="font-display text-lg font-bold tracking-tight text-ocean-900"
+        >
+          Safe Surf<span class="text-sky-500">Club</span>
+        </a>
+        <ul class="flex flex-wrap items-center gap-2 text-sm sm:gap-4">
+          <li>
+            <a
+              href="#tips"
+              class="rounded-full px-3 py-1.5 text-ocean-700 transition hover:bg-sky-100"
+              >Smart tips</a
+            >
+          </li>
+          <li>
+            <a
+              href="#rules"
+              class="rounded-full px-3 py-1.5 text-ocean-700 transition hover:bg-sky-100"
+              >Golden rules</a
+            >
+          </li>
+          <li>
+            <a
+              href="#help"
+              class="rounded-full bg-sky-500 px-4 py-1.5 font-medium text-white shadow-sm transition hover:bg-sky-600"
+              >Get help</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero: large type, max-width, padding scale -->
+      <section
+        class="mx-auto max-w-5xl px-4 pb-16 pt-10 sm:px-6 sm:pt-14"
+        aria-labelledby="hero-heading"
+      >
+        <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <p
+              class="mb-3 inline-block rounded-full bg-sky-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-sky-800"
+            >
+              For kids &amp; families
+            </p>
+            <h1
+              id="hero-heading"
+              class="font-display text-4xl font-bold leading-tight text-ocean-900 sm:text-5xl"
+            >
+              Be clever, be kind, be
+              <span class="text-sky-600">safe online</span>
+            </h1>
+            <p class="mt-4 max-w-xl text-lg text-slate-600">
+              The internet is an amazing place to learn and play. These simple
+              ideas help you enjoy it without giving away your privacy or
+              trusting the wrong people.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a
+                href="#tips"
+                class="inline-flex items-center justify-center rounded-xl bg-ocean-700 px-5 py-3 text-sm font-semibold text-white shadow-md transition hover:bg-ocean-900"
+              >
+                Explore the tips
+              </a>
+              <a
+                href="#rules"
+                class="inline-flex items-center justify-center rounded-xl border-2 border-sky-200 bg-white px-5 py-3 text-sm font-semibold text-ocean-800 transition hover:border-sky-400 hover:bg-sky-50"
+              >
+                See the golden rules
+              </a>
+            </div>
+          </div>
+          <!-- Decorative card: shadow, rounded-3xl, ring -->
+          <div
+            class="relative rounded-3xl bg-gradient-to-br from-sky-400 to-indigo-500 p-1 shadow-xl shadow-sky-200/60"
+            role="presentation"
+          >
+            <div
+              class="rounded-[1.4rem] bg-white p-6 sm:p-8"
+            >
+              <p class="font-display text-sm font-semibold text-sky-600">
+                Quick safety check
+              </p>
+              <p class="mt-2 text-2xl font-bold text-slate-900">
+                Would you tell a stranger your home address in real life?
+              </p>
+              <p class="mt-4 text-slate-600">
+                If the answer is <strong>no</strong>, don’t share it in games,
+                chats, or profiles either. Personal details stay private.
+              </p>
+              <ul class="mt-6 space-y-2 text-sm text-slate-700">
+                <li class="flex items-start gap-2">
+                  <span
+                    class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700"
+                    aria-hidden="true"
+                    >✓</span
+                  >
+                  Use nicknames, not your full name, in public spaces.
+                </li>
+                <li class="flex items-start gap-2">
+                  <span
+                    class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700"
+                    aria-hidden="true"
+                    >✓</span
+                  >
+                  Talk to a trusted adult if something feels weird or scary.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Topic cards: grid, gap, hover states -->
+      <section
+        id="tips"
+        class="border-t border-sky-100 bg-white/60 py-16"
+        aria-labelledby="tips-heading"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-6">
+          <h2
+            id="tips-heading"
+            class="font-display text-3xl font-bold text-ocean-900"
+          >
+            Smart tips for everyday online life
+          </h2>
+          <p class="mt-2 max-w-2xl text-slate-600">
+            Each card is a small habit. Your teacher can show you which Tailwind
+            classes control spacing, color, and layout.
+          </p>
+          <div
+            class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <article
+              class="group rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-sky-200 hover:shadow-md"
+            >
+              <div
+                class="flex h-11 w-11 items-center justify-center rounded-xl bg-amber-100 text-xl"
+                aria-hidden="true"
+              >
+                🔐
+              </div>
+              <h3 class="mt-4 font-display font-semibold text-ocean-900">
+                Lock your accounts
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Use strong passwords with a grown-up’s help. Never share
+                passwords—not even with friends.
+              </p>
+            </article>
+            <article
+              class="group rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-sky-200 hover:shadow-md"
+            >
+              <div
+                class="flex h-11 w-11 items-center justify-center rounded-xl bg-violet-100 text-xl"
+                aria-hidden="true"
+              >
+                💬
+              </div>
+              <h3 class="mt-4 font-display font-semibold text-ocean-900">
+                Strangers are still strangers
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                People online might not be who they say they are. Don’t meet up
+                or send photos without a trusted adult.
+              </p>
+            </article>
+            <article
+              class="group rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-sky-200 hover:shadow-md"
+            >
+              <div
+                class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-100 text-xl"
+                aria-hidden="true"
+              >
+                🧩
+              </div>
+              <h3 class="mt-4 font-display font-semibold text-ocean-900">
+                Think before you click
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Weird links and “free prizes” can be tricks. When unsure, close
+                the tab and ask an adult.
+              </p>
+            </article>
+            <article
+              class="group rounded-2xl border border-slate-100 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-sky-200 hover:shadow-md"
+            >
+              <div
+                class="flex h-11 w-11 items-center justify-center rounded-xl bg-rose-100 text-xl"
+                aria-hidden="true"
+              >
+                🤝
+              </div>
+              <h3 class="mt-4 font-display font-semibold text-ocean-900">
+                Kindness counts
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Words stick. Treat others the way you want to be treated—and
+                tell an adult if you see bullying.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Golden rules: numbered list with Tailwind -->
+      <section
+        id="rules"
+        class="py-16"
+        aria-labelledby="rules-heading"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-6">
+          <div class="overflow-hidden rounded-3xl bg-ocean-900 text-white shadow-xl">
+            <div class="grid lg:grid-cols-2">
+              <div class="p-8 sm:p-10 lg:p-12">
+                <h2
+                  id="rules-heading"
+                  class="font-display text-3xl font-bold"
+                >
+                  Five golden rules
+                </h2>
+                <p class="mt-3 text-sky-100/90">
+                  Memorise these like a safety helmet for the internet.
+                </p>
+                <ol class="mt-8 space-y-4">
+                  <li class="flex gap-4">
+                    <span
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500 font-display text-sm font-bold"
+                      >1</span
+                    >
+                    <span class="text-sky-50"
+                      ><strong class="text-white">Ask first</strong> before
+                      downloading apps or buying anything.</span
+                    >
+                  </li>
+                  <li class="flex gap-4">
+                    <span
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500 font-display text-sm font-bold"
+                      >2</span
+                    >
+                    <span class="text-sky-50"
+                      ><strong class="text-white">Keep private info private</strong>
+                      — school, address, phone, photos.</span
+                    >
+                  </li>
+                  <li class="flex gap-4">
+                    <span
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500 font-display text-sm font-bold"
+                      >3</span
+                    >
+                    <span class="text-sky-50"
+                      ><strong class="text-white">Screens off at bedtime</strong>
+                      — rest helps your brain and mood.</span
+                    >
+                  </li>
+                  <li class="flex gap-4">
+                    <span
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500 font-display text-sm font-bold"
+                      >4</span
+                    >
+                    <span class="text-sky-50"
+                      ><strong class="text-white">Tell a trusted adult</strong>
+                      if something upsets you. You won’t get in trouble for
+                      asking for help.</span
+                    >
+                  </li>
+                  <li class="flex gap-4">
+                    <span
+                      class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-sky-500 font-display text-sm font-bold"
+                      >5</span
+                    >
+                    <span class="text-sky-50"
+                      ><strong class="text-white">Balance screen time</strong>
+                      with play outside, hobbies, and family time.</span
+                    >
+                  </li>
+                </ol>
+              </div>
+              <div
+                class="flex flex-col justify-center border-t border-white/10 bg-white/5 p-8 sm:p-10 lg:border-l lg:border-t-0 lg:p-12"
+              >
+                <p class="font-display text-lg font-semibold text-sky-200">
+                  Class challenge
+                </p>
+                <p class="mt-3 text-sky-100/90">
+                  In pairs, pick one rule and rewrite it as a poster headline in
+                  plain language for younger children.
+                </p>
+                <p class="mt-6 text-sm text-sky-200/80">
+                  Bonus: change one Tailwind class on this page (for example a
+                  background colour) and describe what happened.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Help / footer -->
+      <section
+        id="help"
+        class="border-t border-sky-100 bg-sky-50/80 py-14"
+        aria-labelledby="help-heading"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-6">
+          <h2
+            id="help-heading"
+            class="font-display text-2xl font-bold text-ocean-900"
+          >
+            If you need help
+          </h2>
+          <p class="mt-2 max-w-2xl text-slate-600">
+            Always talk to a parent, carer, or teacher you trust. They can help
+            report problems and keep you safe.
+          </p>
+          <div
+            class="mt-8 flex flex-col gap-4 rounded-2xl border border-sky-100 bg-white p-6 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <p class="text-sm text-slate-600">
+              <strong class="text-ocean-900">Remember:</strong> you’re learning
+              to use powerful tools. Pausing and asking questions is a smart
+              move—not a silly one.
+            </p>
+            <a
+              href="#"
+              class="inline-flex shrink-0 justify-center rounded-xl bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-700"
+              >Back to top</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-sky-100 bg-white py-8 text-center text-sm text-slate-500">
+      <p class="mx-auto max-w-lg px-4">
+        Safe Surf Club — a classroom demo page. Content is for learning only;
+        your school or family may have extra rules for devices and accounts.
+      </p>
+      <p class="site-credit mt-2 text-xs text-slate-400">
+        Built with HTML + styles.css + Tailwind CSS (CDN).
+      </p>
+    </footer>
+  </body>
+</html>

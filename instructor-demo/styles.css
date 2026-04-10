@@ -1,0 +1,24 @@
+/*
+  Custom CSS alongside Tailwind — both are valid on one page.
+
+  Most of this site uses Tailwind utility classes in the HTML.
+  This file is for small, global touches that are easier (or nicer)
+  to keep in one place: selection colour, focus rings, etc.
+*/
+
+::selection {
+  background-color: rgb(186 230 253);
+  color: rgb(12 74 110);
+}
+
+/* Shared focus style for keyboard users — works with Tailwind links/buttons */
+a:focus-visible {
+  outline: 2px solid rgb(14 165 233);
+  outline-offset: 2px;
+}
+
+/* Example class selector mixed with Tailwind classes on the same tag */
+.site-credit {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}

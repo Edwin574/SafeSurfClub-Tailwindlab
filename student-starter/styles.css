@@ -1,0 +1,39 @@
+/*
+  Plain CSS — same ideas you already know from “normal” stylesheets:
+  selector { property: value; }
+
+  This file gives the starter page a gentle default look.
+  When you add Tailwind classes in HTML, those classes usually override
+  these rules for that element (because a class is more specific than
+  just “body” or “a” by itself).
+*/
+
+body {
+  margin: 0;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+}
+
+/* Links: classic “write a rule for all <a>” style */
+a {
+  color: #0369a1;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: #0c4a6e;
+}
+
+/* Headings: a tiny bit of spacing so the page isn’t cramped */
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+h1 {
+  margin-top: 0;
+}
